@@ -17,7 +17,7 @@
 - 📺 Founder of [**CyberTutor**](https://www.youtube.com/@CyberTutor24) : cybersecurity education on YouTube (3.0K+ subscribers)
 - 📘 Author of [***The Three Corners***](https://amzn.eu/d/02xEcvC8) (Brain · Body · Soul) : self-help, published on Amazon KDP
 - 🤝 President & Founder of Brunel Cybersecurity Society (BCSS)
-- 🌍 Based in London | Arabic & English speaker
+- 🌍 Based in London | Native Arabic & English speaker
 
 ---
 
