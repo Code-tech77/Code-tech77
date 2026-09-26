@@ -2,7 +2,7 @@
 <h3 align="center">Cloud Security Engineer in the making | Azure & DevOps | Cybersecurity Educator</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Securing+the+cloud%2C+one+lab+at+a+time;SC-900+Certified+%7C+Entra+ID+%7C+Defender+%7C+Sentinel;Youtube+Content+Creator+(CyberTutor)+%F0%9F%8E%A5;Junior+DevOps+Engineer+%40+Brunel+Talent+Marketplace&center=true&width=600&height=40&color=58A6FF&vCenter=true&size=20" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Securing+the+cloud%2C+one+lab+at+a+time;SC-900+Certified+%7C+Entra+ID+%7C+Defender+%7C+Sentinel;Youtube+Content+Creator+(CyberTutor)+%F0%9F%8E%A5;Software+Engineer+%40+Brunel+Talent+Marketplace&center=true&width=600&height=40&color=58A6FF&vCenter=true&size=20" />
 </p>
 
 ---
@@ -11,7 +11,7 @@
 
 - 🎓 Computer Science with Cybersecurity student @ Brunel University London
 - ☁️ CompTIA Security+ certified : working toward Cloud Security Engineer roles
-- 🛠️ Junior DevOps Engineer @ Brunel Talent Marketplace - CI/CD pipelines, workflow automation
+- 🛠️ Software Engineer @ Brunel Talent Marketplace - CI/CD pipelines, workflow automation
 - 🧩 I build projects around real problems I run into day to day, every project exists to solve something I've actually faced
 - 🏠 Building and documenting real infrastructure: self-hosted cloud storage, homelabs, automation tools
 - 📺 Founder of [**CyberTutor**](https://www.youtube.com/@CyberTutor24) : cybersecurity education on YouTube (3.0K+ subscribers)
