@@ -11,7 +11,6 @@
 
 - 🎓 Computer Science with Cybersecurity student @ Brunel University London
 - ☁️ CompTIA Security+ certified : working toward Cloud Security Engineer roles
-- 🛠️ Software Engineer @ Brunel Talent Marketplace - CI/CD pipelines, workflow automation
 - 🧩 I build projects around real problems I run into day to day, every project exists to solve something I've actually faced
 - 🏠 Building and documenting real infrastructure: self-hosted cloud storage, homelabs, automation tools
 - 📺 Founder of [**CyberTutor**](https://www.youtube.com/@CyberTutor24) : cybersecurity education on YouTube (3.0K+ subscribers)
