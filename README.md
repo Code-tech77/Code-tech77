@@ -40,5 +40,5 @@
 <p align="center">
   <a href="https://www.youtube.com/@CyberTutor24"><img src="https://custom-icon-badges.demolab.com/badge/-Subscribe%20For%20More-red?style=for-the-badge&logo=video&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/mohammed-zuoriki-856133250/"><img src="https://custom-icon-badges.demolab.com/badge/Let's%20connect%20on%20LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://code-tech77.github.io/new-portfolio/"><img src="https://custom-icon-badges.demolab.com/badge/-Visit%20My%20Portfolio-yellow?style=for-the-badge&logo=website&logoColor=white"/></a>
+  <a href="https://mypersonalwebsite-lac.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Visit%20My%20Portfolio-yellow?style=for-the-badge&logo=website&logoColor=white"/></a>
 </p>
