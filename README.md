@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mohammed Zuoriki 👋</h1>
-<h3 align="center">Cloud Security Engineer in the making | Azure & DevOps | Cybersecurity Educator</h3>
+<h3 align="center">Security Engineer in the making | Linux & Homelabs | Cybersecurity Educator</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Securing+the+cloud%2C+one+lab+at+a+time;SC-900+Certified+%7C+Entra+ID+%7C+Defender+%7C+Sentinel;Youtube+Content+Creator+(CyberTutor)+%F0%9F%8E%A5;Software+Engineer+%40+Brunel+Talent+Marketplace&center=true&width=600&height=40&color=58A6FF&vCenter=true&size=20" />
