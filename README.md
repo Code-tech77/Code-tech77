@@ -1,95 +1,45 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/hero-mobile-still.svg">
-    <source media="(max-width: 640px)" srcset="./assets/hero-mobile.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.svg">
-    <img src="./assets/hero.svg" width="100%" alt="Mohammed Zuoriki: Cloud & AI Security, DevSecOps, Cybersecurity Educator. A cosy café window at night with a laptop showing a security shield and a steaming cup of coffee.">
-  </picture>
-</p>
+github readme backup : 
+
+<h1 align="center">Hi, I'm Mohammed Zuoriki 👋</h1>
+<h3 align="center">Security Engineer in the making | Linux & Homelabs | Cybersecurity Educator</h3>
 
 <p align="center">
-  <strong>Powered by coffee, driven by curiosity: securing the cloud one lab at a time.</strong>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Securing+the+cloud%2C+one+lab+at+a+time;SC-900+Certified+%7C+Entra+ID+%7C+Defender+%7C+Sentinel;Youtube+Content+Creator+(CyberTutor)+%F0%9F%8E%A5;Software+Engineer+%40+Brunel+Talent+Marketplace&center=true&width=600&height=40&color=58A6FF&vCenter=true&size=20" />
 </p>
+
+---
+
+### ☕️ About Me
+
+- 🎓 Computer Science with Cybersecurity student @ Brunel University London
+- ☁️ CompTIA Security+ certified : working toward Cloud Security Engineer roles
+- 🧩 I build projects around real problems I run into day to day, every project exists to solve something I've actually faced
+- 🏠 Building and documenting real infrastructure: self-hosted cloud storage, homelabs, automation tools
+- 📺 Founder of [**CyberTutor**](https://www.youtube.com/@CyberTutor24) : cybersecurity education on YouTube (3.0K+ subscribers)
+- 📘 Author of [***The Three Corners***](https://amzn.eu/d/02xEcvC8) (Brain · Body · Soul) : self-help, published on Amazon KDP
+- 🌍 Based in London | Native Arabic & English speaker
+
+---
+
+### 🚀 Open to Opportunities
+
+**Actively looking for a Placement Year / Internship** in Cloud Security or Security Engineering. I bring hands on Azure administration experience, real world DevOps & CI/CD work, and a habit of documenting everything I build, happy to share my portfolio, homelab write ups, and project case studies on request.
+
+📩 Open to chatting : reach out via [LinkedIn](https://www.linkedin.com/in/mohammed-zuoriki-856133250/)
+
+---
+
+### 🧰 Languages and Tools
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="SQL"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow"/> <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="40" height="40" alt="Ollama"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40" height="40" alt="Flask"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="40" height="40" alt="Canva"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="GitHub Actions"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="40" height="40" alt="Eclipse"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" width="40" height="40" alt="Notion"/> <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="40" height="40" alt="Obsidian"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" height="40" alt="Vercel"/> <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="40" height="40" alt="Hostinger"/> <img src="https://cdn.simpleicons.org/tailscale/FFFFFF" width="40" height="40" alt="Tailscale"/> <img src="https://cdn.simpleicons.org/pihole/96060C" width="40" height="40" alt="Pi-hole"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="40" height="40" alt="Ubuntu"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-plain.svg" width="40" height="40" alt="Debian"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" width="40" height="40" alt="Red Hat"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" width="40" height="40" alt="Arch Linux"/> <img src="https://cdn.simpleicons.org/linuxmint/87CF3E" width="40" height="40" alt="Linux Mint"/> <img src="https://cdn.simpleicons.org/kalilinux/557C94" width="40" height="40" alt="Kali Linux"/><img src="https://cdn.simpleicons.org/swift/557C94" width="40" height="40" alt="Swift"/><img src="https://cdn.simpleicons.org/terraform/557C94" width="40" height="40" alt="Terraform"/> </p>
+
+---
+### 📺 Latest YouTube Videos
+<p align="center"> <!-- BEGIN YOUTUBE-CARDS --> <a href="https://youtu.be/6IMe05sS-No?si=f3Oq4ut1oDWCK60J"><img src="https://ytcards.demolab.com/?id=6IMe05sS-No&title=What+is+XSS+Attack+?!&lang=en&timestamp=1765898031&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="What is XSS Attack ?!"/></a><a href="https://youtu.be/dhZT9xNSbz0?si=JY-k8f6jmH3IKa6Q"><img src="https://ytcards.demolab.com/?id=dhZT9xNSbz0&title=Understanding+Firewalls&lang=en&timestamp=1737014400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="Understanding Firewalls"/></a><a href="https://youtu.be/eW7EZDwLzXI?si=4Hglvk4A7n5pgQgP"><img src="https://ytcards.demolab.com/?id=eW7EZDwLzXI&title=Salt+Hashing+in+Cybersecurity&lang=en&timestamp=1765898031&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="Salt Hashing in Cybersecurity"/></a><a href="https://youtu.be/-NHmGBV_Gvo?si=FtcwcEfTqHoBjlq7"><img src="https://ytcards.demolab.com/?id=-NHmGBV_Gvo&title=What+is+a+VPN&lang=en&timestamp=1765898031&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="Introduction to VPNs"/></a><a href="https://youtu.be/iF5rtNpXDjI?si=CRqUWgowvrsXl8L6"><img src="https://ytcards.demolab.com/?id=iF5rtNpXDjI&title=Understanding+Firewalls+Part+2&lang=en&timestamp=1765898031&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="Understanding Firewalls Part 2"/></a><a href="https://youtu.be/obP8W3F0VDM?si=Ae_WMwx9iDq9Lv4J"><img src="https://ytcards.demolab.com/?id=obP8W3F0VDM&title=What+is+a+VPN?&lang=en&timestamp=1765898031&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=265&border_radius=5&duration=43" alt="What is a VPN ?"/></a> <!-- END YOUTUBE-CARDS --> </p>
+
+---
 
 <p align="center">
-  <a href="https://github.com/Code-tech77?tab=repositories"><img src="./assets/repositories.svg" height="46" alt="Browse my repositories"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/mohammed-zuoriki-856133250/"><img src="./assets/linkedin.svg" height="46" alt="Connect on LinkedIn"></a>&nbsp;
-  <a href="https://www.youtube.com/@CyberTutor24"><img src="./assets/youtube.svg" height="46" alt="Watch CyberTutor on YouTube"></a>
+  <a href="https://www.youtube.com/@CyberTutor24"><img src="https://custom-icon-badges.demolab.com/badge/-Subscribe%20For%20More-red?style=for-the-badge&logo=video&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mohammed-zuoriki-856133250/"><img src="https://custom-icon-badges.demolab.com/badge/Let's%20connect%20on%20LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://mypersonalwebsite-lac.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Visit%20My%20Portfolio-yellow?style=for-the-badge&logo=website&logoColor=white"/></a>
 </p>
-
-<br>
-
-<h3 align="center"><img src="./assets/now.svg" width="380" alt="What's brewing: what I'm doing right now"></h3>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/current-mobile.svg">
-    <img src="./assets/current.svg" width="100%" alt="AI Security Engineer at FalconTag: threat modelling and red teaming AI features, plus repo, CI/CD and cloud security reviews. Software Engineer at Brunel Talent Marketplace: building CI/CD pipelines and workflow automation. Founder and President of the Brunel Cybersecurity Society, a 100+ member community. Founder and Creator of CyberTutor, cybersecurity education on YouTube for 3K+ subscribers.">
-  </picture>
-</p>
-
-> [!TIP]
-> **Open to a Placement Year or Internship** in Cloud Security or Security Engineering. I'm happy to talk over a (virtual) coffee. [Say hi on LinkedIn](https://www.linkedin.com/in/mohammed-zuoriki-856133250/).
-
-<br>
-
-<h3 align="center"><img src="./assets/projects.svg" width="380" alt="House specials: featured projects"></h3>
-
-<h3>
-  <a href="https://github.com/Code-tech77/Orcale-Cowrie-Honeypot-Lab"><img align="left" width="28%" src="./assets/proj-honeypot.svg" alt="A honey pot labelled SSH 2222 with attacker bugs crawling towards it"></a>
-  <a href="https://github.com/Code-tech77/Orcale-Cowrie-Honeypot-Lab">Cowrie Honeypot Lab ↗</a>
-</h3>
-
-`Oracle Cloud` `Cowrie` `Docker` `Grafana`
-
-I left a fake SSH server open to the internet on purpose, then watched who tried to break in. Grafana charts every login attempt, password and command the attackers try.
-
-<br clear="left">
-
-<h3>
-  <a href="https://github.com/Code-tech77/private-cloud-docs"><img align="left" width="28%" src="./assets/proj-cloud.svg" alt="A Raspberry Pi linked to a private cloud and a phone through a Tailscale tunnel"></a>
-  <a href="https://github.com/Code-tech77/private-cloud-docs">Pi Private Cloud ↗</a>
-</h3>
-
-`Raspberry Pi` `Nextcloud` `Docker` `Tailscale`
-
-My own cloud storage running on a Raspberry Pi at home. I reach it securely from anywhere over Tailscale, with no open ports and no third-party cloud.
-
-<br clear="left">
-
-<h3>
-  <a href="https://github.com/Code-tech77/Cyber-Intel-AI-Agentic-RAG-AI"><img align="left" width="28%" src="./assets/proj-intel.svg" alt="Documents feeding a team of AI agents that produce a security report"></a>
-  <a href="https://github.com/Code-tech77/Cyber-Intel-AI-Agentic-RAG-AI">Cyber Intel AI ↗</a>
-</h3>
-
-`Python` `CrewAI` `FAISS` `Streamlit`
-
-Ask a security question and a team of AI agents researches, analyses, writes and reviews a structured threat report, grounded in a local knowledge base and live threat intel.
-
-<br clear="left">
-
-<br>
-
-<h3 align="center"><img src="./assets/tools.svg" width="380" alt="Behind the counter: my toolkit"></h3>
-
-<p align="center">
-  <img src="./assets/security-cloud.svg" width="400" alt="Security and Cloud: Azure, Google Cloud, Kali Linux, Wireshark, Burp Suite, OWASP, Docker, Terraform, Tailscale, Raspberry Pi">
-  <img src="./assets/development.svg" width="400" alt="Build and Automate: Python, Java, JavaScript, TypeScript, Bash, SQL, React, Flask, GitHub Actions, Ollama">
-</p>
-
-<br>
-
-<h3 align="center"><img src="./assets/videos.svg" width="380" alt="Fresh from the oven: latest CyberTutor videos"></h3>
-
-<p align="center"> <!-- BEGIN YOUTUBE-CARDS --> <a href="https://youtu.be/6IMe05sS-No?si=f3Oq4ut1oDWCK60J"><img src="https://ytcards.demolab.com/?id=6IMe05sS-No&title=What+is+XSS+Attack+?!&lang=en&timestamp=1765898031&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="What is XSS Attack ?!"/></a><a href="https://youtu.be/dhZT9xNSbz0?si=JY-k8f6jmH3IKa6Q"><img src="https://ytcards.demolab.com/?id=dhZT9xNSbz0&title=Understanding+Firewalls&lang=en&timestamp=1737014400&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="Understanding Firewalls"/></a><a href="https://youtu.be/eW7EZDwLzXI?si=4Hglvk4A7n5pgQgP"><img src="https://ytcards.demolab.com/?id=eW7EZDwLzXI&title=Salt+Hashing+in+Cybersecurity&lang=en&timestamp=1765898031&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="Salt Hashing in Cybersecurity"/></a><a href="https://youtu.be/-NHmGBV_Gvo?si=FtcwcEfTqHoBjlq7"><img src="https://ytcards.demolab.com/?id=-NHmGBV_Gvo&title=What+is+a+VPN&lang=en&timestamp=1765898031&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="Introduction to VPNs"/></a><a href="https://youtu.be/iF5rtNpXDjI?si=CRqUWgowvrsXl8L6"><img src="https://ytcards.demolab.com/?id=iF5rtNpXDjI&title=Understanding+Firewalls+Part+2&lang=en&timestamp=1765898031&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="Understanding Firewalls Part 2"/></a><a href="https://youtu.be/obP8W3F0VDM?si=Ae_WMwx9iDq9Lv4J"><img src="https://ytcards.demolab.com/?id=obP8W3F0VDM&title=What+is+a+VPN?&lang=en&timestamp=1765898031&background_color=%2322160f&title_color=%23f4e7d4&stats_color=%23e3a868&max_title_lines=1&width=265&border_radius=10&duration=43" alt="What is a VPN ?"/></a> <!-- END YOUTUBE-CARDS --> </p>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer-still.svg">
-    <img src="./assets/footer.svg" width="100%" alt="A night city skyline with a café sign reading: Thanks for stopping by, stay cosy, stay patched.">
-  </picture>
-</p>
-
-<p align="center"><sub>Also the author of <a href="https://amzn.eu/d/02xEcvC8"><i>The Three Corners</i></a> (Brain · Body · Soul)</sub></p>
