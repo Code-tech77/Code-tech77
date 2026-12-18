@@ -1,5 +1,3 @@
-github readme backup : 
-
 <h1 align="center">Hi, I'm Mohammed Zuoriki 👋</h1>
 <h3 align="center">Security Engineer in the making | Linux & Homelabs | Cybersecurity Educator</h3>
 
