@@ -1,0 +1,33 @@
+# Save as: .github/workflows/snake.yml in your Code-tech77/Code-tech77 repo
+name: Generate snake animation
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # once a day
+  workflow_dispatch:       # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate coffee-coloured snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#6F4E37&color_dots=#F5E6D3,#E3C9A8,#C8A27C,#A0785A,#6F4E37
+            dist/github-snake-dark.svg?color_snake=#F5E6D3&color_dots=#2b1d14,#4a3222,#6F4E37,#A0785A,#C8A27C&color_background=#1a120b
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
